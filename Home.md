@@ -4,5 +4,5 @@ Welcome to the KELP wiki!
 
 Kelp Live
 
-* Schema
-* Sample State
+* [Schema](https://github.com/aghlichl/KELP/wiki/Schema)
+* [Sample State](https://github.com/aghlichl/KELP/wiki/Sample-State)
