@@ -1,11 +1,11 @@
 ## Schedule: Minimum Viable Product(MVP)
 
 ## Overview
-* Kelp is a clone of Yelp. Find Businesses near by with Ratings and Comments.
+* * Kelp is a clone of Yelp. Find Businesses near by with Ratings and Comments.
 
 ## Milestones
 1. New Account Creation/Demo Login
-* 1.5 day - 2/28/19
+* * 1.5 day - 2/28/19
 
 2. Host on Heroku
 * 0.5 days - 2/28/19
