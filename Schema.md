@@ -23,10 +23,6 @@
 | `id`            | integer        | not null, primary key          |
 | `body`          | string         | not null                       |
 | `rating`        | integer        | not null                       |
-| `photos`        | varbinary(max) |                                |
-| `num_useful`    | integer        |                                |
-| `num_cool`      | integer        |                                |
-| `num_funny`     | integer        |                                |
 | `user_id`       | integer        | not null, indexed, foreign key |
 | `business_id`   | integer        | not null, indexed, foreign key |
 | `created_at`    | datetime       | not null                       |
@@ -49,7 +45,6 @@
 | `address`       | string        | not null              |
 | `phone`         | string        | not null              |
 | `website`       | string        | not null              |
-| `avg_rating`    | float         | not null              |
 | `created_at`    | datetime      | not null              |
 | `update_at`     | datetime      | not null              |
 
