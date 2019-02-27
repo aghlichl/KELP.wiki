@@ -1,6 +1,6 @@
 ## Schedule: Minimum Viable Product(MVP)
 
-## Overview: 
+## Overview
 * Kelp is a clone of Yelp. Find Businesses near by with Ratings and Comments.
 
 ## Milestones
