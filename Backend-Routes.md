@@ -3,18 +3,18 @@ GET / Single HTML page for the React container
 
 # API Endpoints
 ## Users
-`POST /api/users` - Sign Up a new user
+`POST /api/users` - Create a new User
 
 `POST /api/session` - Log in an existing user
 
 `DELETE /api/session` - Log out an existing user
 
-## Restaurants
-`GET /api/restaurants` - Get abbreviated list of all restaurants for quick searching
+## Businesses
+`GET /api/businesses` - Get all businesses, used for search/filter
 
-`GET /api/restaurants/:id` - Get full information for a specific restaurant, including reviews
+`GET /api/businesses/:id` - Show Business info such as reviews, ratings, etc.
 
-`POST /api/restaurants` - Create a new restaurant
+`POST /api/businesses` - Create a new business
 
 ## Reviews
 `POST /api/restaurant/:restaurant_id/review` - Create a review for an existing restaurant
