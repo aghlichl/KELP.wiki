@@ -19,7 +19,11 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `Sign Up Form`
 * `/business/:id`
-  * `business view`
-  * 
+  * `business info`
+    *  `Photo Container`
+    *  `Map Container`
+  * `Review Index`
+    * `Review Index Item`
+    * `Review Form`
 
 
