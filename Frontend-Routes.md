@@ -6,4 +6,8 @@
     * Main Component
     * Footer
 
+
 # Routes
+* `/`
+  * `Home` Splash Page
+  * 
