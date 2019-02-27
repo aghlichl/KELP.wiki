@@ -2,6 +2,7 @@
 
 # Routes
 * Root
-* * App
-* * * NavBar
-* * * Main Component
+  * App
+    * Search Bar Nav
+    * Main Component
+    * Footer
