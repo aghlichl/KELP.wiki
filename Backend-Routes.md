@@ -16,7 +16,7 @@ GET / Single HTML page for the React container
 
 `POST /api/restaurants` - Create a new restaurant
 
-Reviews
+## Reviews
 `POST /api/restaurant/:restaurant_id/review` - Create a review for an existing restaurant
 
 `PATCH /api/restaurant/:restaurant_id/review/:id` - Edit a review for an existing restaurant
