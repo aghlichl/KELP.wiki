@@ -17,8 +17,8 @@ GET / Single HTML page for the React container
 `POST /api/businesses` - Create a new business
 
 ## Reviews
-`POST /api/business/:business_id/review` - Create a review for an existing business
+`POST /api/reviews` - Create a review for an existing business
 
-`PATCH /api/business/:business_id/review/:id` - Edit existing review from Business Page
+`PATCH /api/review/:id` - Edit existing review from Business Page
 
-`DELETE /api/business/:business_id/review/:id` - Remove an existing review from Business Page
+`DELETE /api/review/:id` - Remove an existing review from Business Page
