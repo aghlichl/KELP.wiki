@@ -8,6 +8,18 @@
 
 
 # Routes
+
+The following routes, defined in App, will render components between NavBar and Footer.
+
+
 * `/`
   * `Home` Splash Page
+* `/login`
+  * `Login Form`
+* `/signup`
+  * `Sign Up Form`
+* `/business/:id`
+  * `business view`
   * 
+
+
