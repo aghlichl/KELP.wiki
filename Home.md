@@ -7,6 +7,6 @@ Kelp Live
 * [Backend Routes](https://github.com/aghlichl/KELP/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/aghlichl/KELP/wiki/Frontend-Routes)
 * [MVP List](https://github.com/aghlichl/KELP/wiki/MVP-List)
-* [Schema](https://github.com/aghlichl/KELP/wiki/Schema)
 * [Sample State](https://github.com/aghlichl/KELP/wiki/Sample-State)
+* [Schema](https://github.com/aghlichl/KELP/wiki/Schema)
 
