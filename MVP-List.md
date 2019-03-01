@@ -10,7 +10,7 @@
 * Users can't use certain features without logging in (creating chirps & likes)
 
 **2. Host on Heroku**(0.5 days - 2/28/19)
-   * 
+   * Site up and running on Heroku with no bugs.
 
 **3. Business Page**(2 days - 3/2/19)
   * Have a Business Index Page
