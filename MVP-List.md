@@ -5,9 +5,9 @@
 
 ## Milestones
 **1. New Account Creation/Demo Login**(1.5 day - 2/28/19)
-   * Users can sign up, sign in, log out
-* * Users can use a demo login to try the site
-* * Users can't use certain features without logging in (creating chirps & likes)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating chirps & likes)
 
 **2. Host on Heroku**(0.5 days - 2/28/19)
    * 
