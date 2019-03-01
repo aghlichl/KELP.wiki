@@ -1,6 +1,6 @@
 # KELP SCHEMA
 
-`USER`
+## users
 
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
@@ -16,7 +16,7 @@
 
 
 
-`REVIEW`
+## reviews
 
 | **column name** | **data type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
@@ -34,7 +34,7 @@
 - index on `business_id` unique: true
 
 
-`BUSINESS`
+## businesses
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
