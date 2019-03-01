@@ -12,13 +12,17 @@ GET / Single HTML page for the React container
 ## Businesses
 `GET /api/businesses` - Get all businesses, used for search/filter
 
-`GET /api/businesses/:id` - Show Business info such as reviews, ratings, etc.
+`GET /api/businesses/:id` - Show business info such as reviews, ratings, etc.
+
+`PATCH /api/businesses/:id` - Update business Info
 
 `POST /api/businesses` - Create a new business
 
 ## Reviews
+`GET /api/businesses/:business_id/reviews` - Fetch all reviews for a given business
+
 `POST /api/reviews` - Create a review for an existing business
 
-`PATCH /api/review/:id` - Edit existing review from Business Page
+`PATCH /api/review/:id` - Edit existing review from business Page
 
 `DELETE /api/review/:id` - Remove an existing review from Business Page
