@@ -18,6 +18,8 @@ GET / Single HTML page for the React container
 
 `POST /api/businesses` - Create a new business
 
+`DELETE /api/businesses` - Remove a business from database
+
 ## Reviews
 `GET /api/businesses/:business_id/reviews` - Fetch all reviews for a given business
 
