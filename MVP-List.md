@@ -23,4 +23,4 @@
    * 1 day - 3/7/19
 
 7. Production ReadME
-  * 0.5 day - 3/7/19
+   * 0.5 day - 3/7/19
